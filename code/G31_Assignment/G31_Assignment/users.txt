@@ -1,0 +1,5 @@
+admin;admin12345;Admin;
+sm1;sm12345;Sales Manager;
+pm1;pm12345;Purchase Manager;
+im1;im12345;Inventory Manager;
+fm1;fm12345;Finance Manager;

@@ -1,0 +1,3 @@
+SupplierX,PO001,2024-11-01,1000.00,Paid
+SupplierY,PO002,,1000.00,Pending
+SupplierZ,PO003,2024-11-05,2250.00,Paid

@@ -1,0 +1,9 @@
+I001,Washing Machine,10,1200
+I002,Refrigerator,8,1800
+I003,Microwave,15,100
+I004,Air Conditioner,5,2500
+I005,Blender,20,99
+I006,Vacuum Cleaner,12,200
+I007,Toaster,18,150
+I008,Coffee Maker,10,450
+I009,Rice Cooker,12,300
